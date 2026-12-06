@@ -12,5 +12,5 @@
  * Jangan letak password, PIN atau ID Sheet dalam fail ini.
  */
 window.APP_CONFIG = {
-  API_URL: ''
+  API_URL: 'https://script.google.com/macros/s/AKfycby5RdFK0NuOE-KYKV7SwrKAcnxc9RAzo4ysCspNKBb2YRzidLAKzH3ABiC5xumTACZx/exec'
 };
